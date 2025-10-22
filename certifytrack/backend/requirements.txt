@@ -1,0 +1,25 @@
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Database
+sqlalchemy==2.0.23
+
+# Authentication & Security
+bcrypt==4.1.2
+PyJWT==2.8.0
+
+# PDF Generation
+reportlab==4.0.7
+
+# QR Code Generation
+qrcode[pil]==7.4.2
+
+# Data Validation
+pydantic==2.5.0
+
+# HTTP & File handling
+python-multipart==0.0.6
+
+# Additional utilities
+Pillow==10.1.0
